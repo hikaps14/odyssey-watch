@@ -1,6 +1,6 @@
 {
-  "last_updated_iso": "2026-12-02T05:26:30.012005-06:00",
-  "last_updated_display": "Wed, Dec 02, 2026 at 05:26 AM CDT",
+  "last_updated_iso": "2026-12-03T07:03:25.684830-06:00",
+  "last_updated_display": "Thu, Dec 03, 2026 at 07:03 AM CDT",
   "blocks_scanned": [
     1,
     2,
@@ -9,8 +9,7 @@
   "allowed_priorities": [
     1,
     2,
-    3,
-    4
+    3
   ],
   "total_scanned_count": 0,
   "showtimes": [
